@@ -135,9 +135,9 @@ export function WhiteGateCalmHero({ content }: { content: NokiaContent }) {
         <span>Bir mesajdan bir fikre...</span>
       </div>
       <div className={styles.content}>
-        <h1 id="whitegate-calm-title">{locale === "en" ? <>Your business.<br />Ready for the AI era.</> : <>Şirketinizi<br />AI çağına taşıyoruz.</>}</h1>
-        <p>Ekibinizin her gün yaptığı işlerde AI'ın nerede yardımcı olacağını belirliyoruz. Size özel uygulamalar ve agentlar geliştirip ekibinizle kullanıma alıyoruz.</p>
-        <Link className={styles.primaryCta} href="/iletisim"><span>İlk uygulamayı konuşalım</span><span aria-hidden="true">↗</span></Link>
+        <h1 id="whitegate-calm-title">{locale === "en" ? <>Your company's<br />first AI employee.</> : <>Şirketinizin<br />ilk AI çalışanı.</>}</h1>
+        <p>Bir mesajla iş verirsiniz. Kullandığınız programlara girer, işi hazırlar, onayınıza getirir.</p>
+        <Link className={styles.primaryCta} href="/iletisim"><span>Ücretsiz danışmanlık alın</span><span aria-hidden="true">↗</span></Link>
         <Link className={styles.mobileCaseLink} href="/yayinlar/nokia-3310-ile-sirket-yonetmek">{content.nokiaMobileLink}</Link>
       </div>
       <Link className={styles.caseCard} href="/yayinlar/nokia-3310-ile-sirket-yonetmek" aria-label={`${content.nokiaCardTitle}: ${locale === "en" ? "read article" : "yazıyı oku"}`}>

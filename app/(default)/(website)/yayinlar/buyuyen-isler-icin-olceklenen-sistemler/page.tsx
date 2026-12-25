@@ -60,7 +60,7 @@ export default function Page() {
               </ul>
 
               <h2>Ne zaman yeni uygulama eklenir?</h2>
-              <p>İlk uygulama gerçek işte kullanılıyor, sahipleri belli ve sınırları görülebiliyorsa ikinci işe bakın. Aksi halde aynı belirsizliği başka departmana taşırsınız. WhiteGate ilk uygulamayı ekiple kullanıma alır; ihtiyaç doğarsa yeni iş alanlarını ve süreklilik kapsamını ayrıca planlar. <a href="/hizmetler">Çalışma biçimimizi görün</a> veya <a href="/iletisim">kendi akışınızı anlatın</a>.</p>
+              <p>İlk uygulama gerçek işte kullanılıyor, sahipleri belli ve sınırları görülebiliyorsa ikinci işe bakın. Aksi halde aynı belirsizliği başka departmana taşırsınız. WhiteGate AI çalışanını kurar ve her ay bakımını yapar; yeni departmanları ayrı teklifle ekler. <a href="/hizmetler">Çalışma biçimimizi görün</a> veya <a href="/iletisim">kendi akışınızı anlatın</a>.</p>
             </div></article>
           </div></div></div>
         </section>

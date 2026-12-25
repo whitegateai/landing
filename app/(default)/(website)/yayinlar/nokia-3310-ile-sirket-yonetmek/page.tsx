@@ -47,7 +47,7 @@ export default function Page() {
             </section>
 
             <section className={styles.system}>
-              <div className={styles.sectionLabel}>02 / AI İŞÇİLERİN İŞ BÖLÜMÜ</div>
+              <div className={styles.sectionLabel}>02 / AI ÇALIŞANIN İŞ BÖLÜMÜ</div>
               <h2>İşi telefon yapmıyor.<br />AI işçileri yapıyor.</h2>
               <p>WhiteGate önce işlerin nasıl yürüdüğünü öğrenir; ardından her AI işçisine belli görevler, kullanabileceği bilgiler ve duracağı sınırlar tanımlar. Bu senaryoda üçü birlikte çalışıyor:</p>
               <ol className={styles.steps}>
@@ -79,9 +79,9 @@ export default function Page() {
                   <p className={styles.processIntro}>En çok takip gerektiren operasyon akışını seçer, işe yarayan ilk kullanım şeklini ekibinizle birlikte kurarız.</p>
                 </div>
                 <ol className={styles.processSteps}>
-                  <li><span aria-hidden="true">01</span><div><h3>Planlıyoruz</h3><p>Ekibinizin gün içinde en çok neyi tekrar tekrar kontrol ettiğine bakıyoruz. AI işçileri hangi bilgiyi bulabilir, hangi kararı siz vermelisiniz? İlk kurulacak işi buradan seçiyoruz.</p></div></li>
-                  <li><span aria-hidden="true">02</span><div><h3>Geliştiriyoruz</h3><p>Size özel AI işçilerini görevleriyle kuruyor, kullandığınız araçlara bağlıyoruz. Talebi okuma, taslak hazırlama, eksik bilgi isteme ve açık işleri izleme görevlerini gerçek örneklerle deniyoruz.</p></div></li>
-                  <li><span aria-hidden="true">03</span><div><h3>Kullanıma alıyoruz</h3><p>Ekibiniz günlük işinde kullanmaya başlıyor. Siz de uzun raporlar yerine “DURUM” gibi kısa bir soruyla özeti alıyorsunuz. İlk kullanımda aksayan noktaları birlikte düzeltiyoruz.</p></div></li>
+                  <li><span aria-hidden="true">01</span><div><h3>Haritalıyoruz</h3><p>Ekibinizin gün içinde en çok neyi tekrar tekrar kontrol ettiğine bakıyoruz. AI işçileri hangi bilgiyi bulabilir, hangi kararı siz vermelisiniz? İlk kurulacak işi buradan seçiyoruz.</p></div></li>
+                  <li><span aria-hidden="true">02</span><div><h3>Kuruyoruz</h3><p>Size özel AI işçilerini görevleriyle kuruyor, kullandığınız araçlara bağlıyoruz. Talebi okuma, taslak hazırlama, eksik bilgi isteme ve açık işleri izleme görevlerini gerçek örneklerle deniyoruz.</p></div></li>
+                  <li><span aria-hidden="true">03</span><div><h3>Yanınızdayız</h3><p>Ekibiniz günlük işinde kullanmaya başlıyor. Siz de uzun raporlar yerine “DURUM” gibi kısa bir soruyla özeti alıyorsunuz. Çalışmasını her ay biz izliyor, aksayan noktaları düzeltiyoruz.</p></div></li>
                 </ol>
               </div>
               <div className={styles.processOutro}><span>3310 burada küçük bir mizah payı taşıyor. Asıl fikir ciddi:</span><p>İşin durumunu öğrenmek için <em>bütün konuşmaları tek tek okumanız gerekmesin.</em></p><span>Hangi işin kendi kendine ilerleyeceği, hangisinin size geleceği tasarımda belirlenir.</span></div>

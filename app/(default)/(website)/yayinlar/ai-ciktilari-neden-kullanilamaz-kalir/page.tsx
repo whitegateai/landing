@@ -62,7 +62,7 @@ export default function Page() {
                 <li>AI'ın doğrudan yanıtlayabileceği, bilgi isteyeceği ve devredeceği durumları ayırın.</li>
                 <li>Yanlış ya da eksik yanıtlarda nedenin kaynaktan mı, kuraldan mı, tasarımdan mı geldiğini kaydedin.</li>
               </ul>
-              <p>WhiteGate bu sınırları şirketinizin gerçek işi üzerinde kurar, uygulamayı gerekli bilgilere bağlar ve ekibinizle kullanıma alır. <a href="/iletisim">İlk AI uygulamanız için konuşalım.</a></p>
+              <p>WhiteGate bu sınırları şirketinizin gerçek işi üzerinde yazar, AI çalışanını bu sınırlarla kurar ve her ay bakımını yapar. <a href="/iletisim">İlk AI çalışanınız için konuşalım.</a></p>
             </div></article>
           </div></div></div>
         </section>

@@ -5,8 +5,8 @@ import { DocsPage } from "@/components/gate/generated/DocsPage";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "AI Dönüşüm Hizmetleri | WhiteGate AI",
-  description: "Şirketinizde AI'ın üstlenebileceği işleri planlıyor, size özel uygulamalar ve agentlar geliştiriyor, ekibinizle kullanıma alıyoruz.",
+  title: "Yönetilen AI Çalışanı Hizmeti | WhiteGate AI",
+  description: "AI çalışanınızı 5 iş gününde kuruyor, kullandığınız araçlara bağlıyor ve her ay bakımını yapıyoruz. Takip, rapor, e-posta ve belge işlerini devredin.",
   path: "/hizmetler",
 });
 

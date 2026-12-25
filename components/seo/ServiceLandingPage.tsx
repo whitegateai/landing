@@ -30,11 +30,11 @@ export function ServiceLandingPage({ service }: { service: ServicePage }) {
                   <div className={styles.eyebrow}>[ WHITEGATE AI / ÇÖZÜM {number} ]</div>
                   <h1>{service.title}</h1>
                   <p>{service.lead}</p>
-                  <a className={styles.heroLink} href="/iletisim">ŞİRKETİNİZDEKİ İŞİ KONUŞALIM <span aria-hidden="true">↗</span></a>
+                  <a className={styles.heroLink} href="/iletisim">ÜCRETSİZ DANIŞMANLIK ALIN <span aria-hidden="true">↗</span></a>
                 </div>
                 <figure className={styles.heroVisual}>
                   <img src={service.image} alt={service.imageAlt} width={1536} height={1024} fetchPriority="high" />
-                  <figcaption>Uygulama türü / {number}</figcaption>
+                  <figcaption>Üstlendiği iş / {number}</figcaption>
                 </figure>
               </div>
             </div></div>
@@ -42,7 +42,7 @@ export function ServiceLandingPage({ service }: { service: ServicePage }) {
 
           <div className={styles.pathway}>
             <div className="padding-global"><div className="container-base">
-              <span>PLANLIYORUZ</span><b aria-hidden="true">→</b><span>GELİŞTİRİYORUZ</span><b aria-hidden="true">→</b><span>KULLANIMA ALIYORUZ</span>
+              <span>HARİTALIYORUZ</span><b aria-hidden="true">→</b><span>KURUYORUZ</span><b aria-hidden="true">→</b><span>YANINIZDAYIZ</span>
             </div></div>
           </div>
 
@@ -51,7 +51,7 @@ export function ServiceLandingPage({ service }: { service: ServicePage }) {
               {service.sections.map((section, index) => (
                 <section className={styles.chapter} key={section.heading}>
                   <div className={styles.chapterHeading}>
-                    <span>// {String(index + 1).padStart(2, "0")}</span>
+                    <span>{String(index + 1).padStart(2, "0")}</span>
                     <h2>{section.heading}</h2>
                   </div>
                   <div className={styles.chapterText}>
@@ -65,7 +65,7 @@ export function ServiceLandingPage({ service }: { service: ServicePage }) {
 
           <section className={styles.related} aria-labelledby="related-services-heading">
             <div className="padding-global"><div className="container-base">
-              <div className={styles.relatedHeading}><span>[ SONRAKİ ADIM ]</span><h2 id="related-services-heading">Başka neler kurabiliriz?</h2></div>
+              <div className={styles.relatedHeading}><span>[ SONRAKİ ADIM ]</span><h2 id="related-services-heading">Başka hangi işleri üstlenir?</h2></div>
               <div className={styles.relatedGrid}>
                 {related.map((item) => (
                   <a href={`/hizmetler/${item.slug}`} key={item.slug}>

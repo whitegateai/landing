@@ -43,7 +43,7 @@ for (const path of [...human, ...machine.map(path => `/ai/${path}`)]) {
       while ((node = walker.nextNode())) {
         const text = node.textContent.replace(/\s+/g, " ").trim();
         if (dictionary[text] && dictionary[text] !== text) assert.fail(`${url} untranslated text: ${text}`);
-        assert.ok(!/[çğıöşüÇĞİÖŞÜ]/.test(text) || /Oluş|Başdemir|Türkiye|Türkçe|Yılmaz/.test(text), `${url} Turkish text: ${text}`);
+        assert.ok(!/[çğıöşüÇĞİÖŞÜ]/.test(text) || /Başdemir|Türkiye|Türkçe|Yılmaz/.test(text), `${url} Turkish text: ${text}`);
       }
     }
     dom.window.close();

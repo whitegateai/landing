@@ -8,6 +8,7 @@ import {
   DocsPostsIntroductionGlobalStyles,
   DocsPostsIntroductionNav,
 } from "@/components/gate/generated/DocsPostsIntroductionPage";
+import { Mini } from "@/components/gate/Minis";
 import styles from "./ExampleScenariosPage.module.css";
 
 const examples = {
@@ -16,37 +17,37 @@ const examples = {
     question: "Bir teklifin son durumu yalnızca onu takip eden kişinin aklındaysa ne olur?",
     user: "Satış ve teslim ekibi",
     input: "Müşteri talebi, teklif dosyası, revizyon ve onay kayıtları",
-    action: "AI gelen talebi özetler, eksik bilgileri işaretler ve sonraki adım için taslak hazırlar.",
+    action: "AI çalışanı gelen talebi özetler, eksik bilgileri işaretler, teklif taslağını hazırlar. Cevap gelmeyen teklifleri izler ve takip mesajını önünüze getirir.",
     check: "Sorumlu çalışan taslağı ve değişiklikleri kontrol eder; teklif ve müşteri iletişimini o onaylar.",
     output: "Teklifin durumu, sahibi, bekleyen kararı ve teslim adımı tek yerde görülür.",
     fit: "Teklif, revize ve teslim bilgisi bugün e-posta, tablo ve mesajlar arasında dağılıyorsa bu örnek konuşmaya değer.",
   },
   "ai-agent-sistemi": {
-    title: "Ürün bilgisi AI asistanı",
+    title: "Müşteri sorusuna yanıt",
     question: "Ekibiniz aynı ürün sorusunun cevabını her seferinde yeniden mi arıyor?",
     user: "Müşteri sorularını yanıtlayan ekip",
     input: "Müşteri sorusu ve onaylı ürün belgeleri",
-    action: "AI belgelerde ilgili bilgiyi bulur, kaynağını gösterir ve yanıt taslağı hazırlar.",
+    action: "AI çalışanı belgelerde ilgili bilgiyi bulur, kaynağını gösterir ve yanıt taslağı hazırlar.",
     check: "Çalışan kaynağı ve taslağı inceler; müşteriye gidecek yanıtı kendisi gönderir.",
-    output: "Ekibin kendi belgeleriyle çalıştığı, günlük kullanım için hazırlanmış bir asistan.",
-    fit: "Bilgi farklı dosyalarda duruyor ve yanıt birkaç kişinin hafızasına bağlı kalıyorsa ilk uygulama adayı olabilir.",
+    output: "Kaynağı belli, gönderilmeye hazır bir yanıt.",
+    fit: "Bilgi farklı dosyalarda duruyor ve yanıt birkaç kişinin hafızasına bağlı kalıyorsa ilk devredilecek iş bu olabilir.",
   },
   "operasyon-paneli": {
-    title: "İş durumu ve karar paneli",
+    title: "Sabah raporu ve gecikme takibi",
     question: "Bir iş geciktiğinde bunu kimin, ne zaman fark ettiğini biliyor musunuz?",
     user: "Operasyon yöneticisi ve iş sahipleri",
     input: "Görev kayıtları, sorumlular, tarihler ve mevcut durum",
-    action: "Uygulama kayıtları bir araya getirir; AI açık işleri özetleyip dikkat gerektiren kayıtları işaretleyebilir.",
+    action: "AI çalışanı her sabah kayıtları kontrol eder, geciken ve bekleyen işleri özetleyip size gönderir.",
     check: "İş sahibi durumu doğrular, önceliği ve yapılacak müdahaleyi belirler.",
-    output: "Sorumlusu, son adımı ve bekleyen kararı görünen bir çalışma paneli.",
+    output: "Sorumlusu, son adımı ve bekleyen kararı yazan kısa bir sabah özeti.",
     fit: "Durum raporu hazırlamak için her hafta farklı kişilere ve dosyalara dönülüyorsa bu örnek anlam kazanır.",
   },
   "otomasyon-ve-entegrasyon": {
-    title: "Talep ve araç bağlantısı",
+    title: "Gelen talebi doğru kişiye iletme",
     question: "Bir talep geldiğinde aynı bilgi kaç araca yeniden yazılıyor?",
     user: "Talebi alan ve işleyen ekip",
     input: "Form veya e-posta talebi, müşteri kaydı ve gerekli belge",
-    action: "AI talebi sınıflandırıp eksik alanları çıkarır; bağlantı uygun araca görev taslağı aktarır.",
+    action: "AI çalışanı talebi okur, eksikleri çıkarır, uygun araçta görevi açar.",
     check: "Çalışan kritik bilgiyi ve yönlendirmeyi onaylar; hata veya eksik veri ayrı görünür.",
     output: "Girişten sorumluya kadar izlenebilen, mevcut araçlara göre tasarlanmış bir iş yolu.",
     fit: "Aynı talep e-posta, CRM ve görev aracında elle taşınıyorsa önce bu aktarım incelenebilir.",
@@ -72,8 +73,8 @@ function Contact({ title }: { title: string }) {
       <div className={styles.inner}>
         <span className={styles.code}>[ SONRAKİ ADIM ]</span>
         <h2>{title}</h2>
-        <p>Uygunluk Görüşmesi’nde işinizi ve kullandığınız araçları dinleriz. İlk uygulama netse kapsam ve teklife geçeriz; belirsizse ayrı bir AI Dönüşüm Planı gerekip gerekmediğine karar veririz.</p>
-        <a href="/iletisim" className={styles.button}>Uygunluk Görüşmesi <span aria-hidden="true">↗</span></a>
+        <p>Ücretsiz AI danışmanlığında işinizi ve kullandığınız araçları dinler, AI’ın bugün neler yapabildiğini canlı gösteririz. 48 saat içinde şirketinize özel AI yol haritasını hazırlarız.</p>
+        <a href="/iletisim" className={styles.button}>Ücretsiz AI Danışmanlığı <span aria-hidden="true">↗</span></a>
       </div>
     </section>, getLocale())
   );
@@ -84,20 +85,20 @@ export function ExampleScenariosIndex({ cases = [] }: { cases?: EditorialListIte
     localizeTree(<Shell>
       <section className={styles.hero}>
         <div className={styles.inner}>
-          <span className={styles.code}>[ N.01 / ÖRNEK UYGULAMALAR ]</span>
-          <h1>AI, sizin şirketinizde hangi işi üstlenebilir?</h1>
-          <p className={styles.lead}>Bunu bir araç listesi değil, ekibinizin her gün yaptığı gerçek bir iş üzerinden düşünün. Aşağıdaki dört anlatım tamamlanmış müşteri vakası değil; kurulabilecek uygulama senaryoları.</p>
+          <span className={styles.code}>[ N.01 / ÖRNEK İŞLER ]</span>
+          <h1>AI çalışanı şirketinizde hangi işi üstlenir?</h1>
+          <p className={styles.lead}>Ekibinizin her gün yaptığı gerçek bir işi düşünün. Aşağıda AI çalışanının üstlenebileceği dört örnek iş var. Bunlar örnek senaryodur, tamamlanmış müşteri vakası değildir.</p>
         </div>
       </section>
 
       <section className={styles.section}>
         <div className={styles.inner}>
           <span className={styles.code}>[ N.02 / NEREDEN BAŞLANIR ]</span>
-          <h2>İlk uygulama, adı belli bir işe bağlanır.</h2>
+          <h2>Önce işi, sonra sınırını yazarız.</h2>
           <div className={styles.threeColumns}>
-            <div><b>01 / İş</b><p>Kim hangi bilgiyi arıyor, hazırlıyor veya aktarıyor?</p></div>
-            <div><b>02 / AI görevi</b><p>AI bilgiyi bulabilir, özetleyebilir ya da bir taslak hazırlayabilir.</p></div>
-            <div><b>03 / İnsan kararı</b><p>Çalışan çıktıyı kontrol eder; müşteriye veya sisteme gidecek adımı onaylar.</p></div>
+            <div><b>İş</b><p>Kim hangi bilgiyi arıyor, hazırlıyor veya aktarıyor?</p></div>
+            <div><b>AI görevi</b><p>AI çalışanı bilgiyi bulur, işi hazırlar, takibini yapar.</p></div>
+            <div><b>İnsan kararı</b><p>Çalışan çıktıyı kontrol eder; müşteriye veya sisteme gidecek adımı onaylar.</p></div>
           </div>
         </div>
       </section>
@@ -106,19 +107,19 @@ export function ExampleScenariosIndex({ cases = [] }: { cases?: EditorialListIte
         <div className={styles.inner}>
           <span className={styles.code}>[ N.03 / KENDİ İŞİNİZE BAKIN ]</span>
           <h2>Şirketinizde hangi soru tekrar tekrar aynı kişiye dönüyor?</h2>
-          <p>Belki ürün bilgisi aranıyor, belki teklifin son durumu soruluyor. İlk görüşmede bu işi ve onu bugün yapan kişiyi buluruz; AI’ın nerede işe yarayacağını birlikte seçeriz.</p>
+          <p>Belki ürün bilgisi aranıyor, belki teklifin son durumu soruluyor. Ücretsiz danışmanlıkta bu işi birlikte buluruz; AI’ın neyi üstlenebileceğini canlı gösteririz.</p>
         </div>
       </section>
 
       <section className={styles.section}>
         <div className={styles.inner}>
           <span className={styles.code}>[ N.04 / ÖRNEK SENARYOLAR ]</span>
-          <h2>Uygulama nasıl görünür?</h2>
+          <h2>Bir iş nasıl yürür?</h2>
           <p className={styles.note}>Her senaryo olası bir başlangıcı gösterir. Gerçek kapsam, şirketinizin belgeleri, araçları ve kullanıcıları incelendikten sonra belirlenir.</p>
           <div className={styles.cards}>
             {Object.entries(examples).map(([slug, item], index) => (
               <a className={styles.card} href={`/vaka-analizleri/${slug}`} key={slug}>
-                <span className={styles.code}>// {String(index + 1).padStart(2, "0")}</span>
+                <Mini prop={(["mail", "headset", "coffee", "note"] as const)[index]} delay={index * 0.5} style={{ width: 72 }} />
                 <h3>{item.title}</h3>
                 <p>{item.question}</p>
                 <span className={styles.cardLink}>Örneği incele ↗</span>
@@ -128,7 +129,7 @@ export function ExampleScenariosIndex({ cases = [] }: { cases?: EditorialListIte
         </div>
       </section>
       <CmsCaseCards cases={cases} />
-      <Contact title="Kendi şirketinizde ilk uygulama ne olabilir?" />
+      <Contact title="Sizin şirketinizde ilk iş ne olurdu?" />
     </Shell>, getLocale())
   );
 }
@@ -140,7 +141,7 @@ export function ExampleScenario({ slug }: { slug: ExampleSlug }) {
       <article>
         <section className={styles.hero}>
           <div className={styles.inner}>
-            <a className={styles.back} href="/vaka-analizleri">← Tüm örnek uygulamalar</a>
+            <a className={styles.back} href="/vaka-analizleri">← Tüm örnek işler</a>
             <span className={styles.code}>[ ÖRNEK SENARYO / MÜŞTERİ VAKASI DEĞİL ]</span>
             <h1>{item.title}</h1>
             <p className={styles.lead}>{item.question}</p>
@@ -159,8 +160,8 @@ export function ExampleScenario({ slug }: { slug: ExampleSlug }) {
 
         <section className={styles.sectionAlt}>
           <div className={styles.inner}>
-            <span className={styles.code}>[ 02 / AI UYGULAMASI ]</span>
-            <h2>AI hangi işi yapar?</h2>
+            <span className={styles.code}>[ 02 / AI ÇALIŞANI ]</span>
+            <h2>AI çalışanı ne yapar?</h2>
             <p>{item.action}</p>
           </div>
         </section>
@@ -178,11 +179,11 @@ export function ExampleScenario({ slug }: { slug: ExampleSlug }) {
             <span className={styles.code}>[ 04 / ELİNİZDE NE OLUR ]</span>
             <h2>Ekibin kullanacağı çıktı</h2>
             <p>{item.output}</p>
-            <p className={styles.note}>Bu anlatım bir teslim veya sonuç taahhüdü değildir. Uygulama, bağlantılar ve kabul ölçütleri teklif kapsamıyla netleşir.</p>
+            <p className={styles.note}>Bu bir örnek senaryodur, sonuç taahhüdü değildir. İşler, bağlantılar ve kabul örnekleri haritalamada birlikte yazılır.</p>
           </div>
         </section>
       </article>
-      <Contact title="Bu işi şirketinizde denemek ister misiniz?" />
+      <Contact title="Bu işi devretmek ister misiniz?" />
     </Shell>, getLocale())
   );
 }

@@ -5,8 +5,8 @@ import { ContactPage } from "@/components/gate/generated/ContactPage";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Uygunluk Görüşmesi | WhiteGate",
-  description: "Operasyon probleminizi, mevcut araçlarınızı ve ilk AI uygulamasını birlikte değerlendirelim; doğru başlangıç yolunu netleştirelim.",
+  title: "Ücretsiz AI Danışmanlığı | WhiteGate AI",
+  description: "30–45 dakikalık ücretsiz AI danışmanlığında AI’ın şirketinizde neler yapabileceğini canlı görün; 48 saat içinde yol haritanızı alın.",
   path: "/iletisim",
 });
 

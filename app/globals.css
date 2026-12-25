@@ -173,16 +173,7 @@ html.gate-arrival-pending .preload:not(#gate-transition-preload) { display: none
   white-space: nowrap;
 }
 
-.olusemre-logo {
-  overflow: hidden;
-}
 
-.olusemre-favicon {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
 
 .whitegate-footer-wordmark {
   display: inline-flex;
@@ -273,9 +264,6 @@ html.gate-arrival-pending .preload:not(#gate-transition-preload) { display: none
   grid-template-columns: minmax(0, 1fr) auto auto;
 }
 
-.footer .footer-bottom-credit {
-  justify-self: end;
-}
 
 .footer .footer-bottom-text {
   grid-column: 1 !important;
@@ -285,13 +273,7 @@ html.gate-arrival-pending .preload:not(#gate-transition-preload) { display: none
   grid-column: 2 !important;
 }
 
-.footer .footer-bottom-credit {
-  grid-column: 3 !important;
-}
 
-.footer .footer-bottom-credit > div:first-child {
-  display: none;
-}
 
 .application-strip {
   position: relative;
@@ -588,9 +570,7 @@ html.gate-arrival-pending .preload:not(#gate-transition-preload) { display: none
     flex-wrap: wrap;
   }
 
-  .footer .footer-bottom-credit {
-    justify-self: auto;
-  }
+
 }
 
 /* Contact belongs to the menu; language stays at the screen's top-right edge. */
@@ -1419,17 +1399,6 @@ html body .whitegate-home .home-example .container-base { padding-block: clamp(5
 .home-example-head { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(18rem, .85fr); align-items: end; gap: 2rem; margin: clamp(2.5rem, 5vw, 4rem) 0 2rem; }
 .home-example-head h2 { max-width: 16ch; margin: 0; }
 .home-example-head p { max-width: 42ch; margin: 0 0 .3rem auto; font-size: clamp(1.05rem, 1.5vw, 1.32rem); line-height: 1.45; }
-.home-example-scene { position: relative; isolation: isolate; overflow: hidden; border: 0; background: transparent; }
-.home-example-scene::before { position: absolute; inset: 0; z-index: 0; content: ''; background: url('/gate-assets/application-cloud-slit-v2.webp') center / cover no-repeat; mask-image: linear-gradient(to bottom, transparent, #000 13%, #000 86%, transparent); opacity: .74; }
-.home-example-flow { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) 2rem minmax(0, 1.22fr) 2rem minmax(0, 1fr); align-items: center; gap: .6rem; padding: clamp(5rem, 8vw, 7rem) clamp(1rem, 3vw, 3rem) clamp(3rem, 5vw, 5rem); }
-.home-example-card { display: flex; min-height: 19rem; flex-direction: column; padding: clamp(1.2rem, 2.2vw, 2rem); border: 0; background: rgba(255,255,255,.82); box-shadow: 0 16px 50px rgba(28,63,79,.065); backdrop-filter: blur(8px); }
-.home-example-card > span { color: #1b6286; font: 600 .72rem/1.3 monospace; letter-spacing: .07em; }
-.home-example-card h3 { margin: auto 0 1.3rem; font-size: clamp(1.4rem, 2vw, 2rem); line-height: 1.15; }
-.home-example-card p { margin: 0; line-height: 1.45; }
-.home-example-ai { min-height: 23rem; background: rgba(249,251,251,.91); }
-.home-example-brand { display: flex; align-items: center; gap: .75rem; margin-bottom: 1.5rem; font-size: .95rem; }
-.home-example-brand img { width: 3rem; height: 3rem; object-fit: contain; }
-.home-example-connector { color: #176287; font: 600 1.65rem/1 monospace; text-align: center; }
 .home-first-decision { position: relative; isolation: isolate; }
 .home-first-decision::before { content: ''; position: absolute; z-index: -1; inset: -2rem -3rem; pointer-events: none; background: url('/gate-assets/first-decision-cloud-v1.webp') center / cover no-repeat; mask-image: linear-gradient(to bottom, transparent, #000 18%, #000 83%, transparent); opacity: .66; }
 
@@ -1466,16 +1435,11 @@ html body .whitegate-home .faq-tab-link { display: block; width: 100%; cursor: p
 
 @media (max-width: 991px) {
   .home-first-decision::before { inset: -2rem 0; }
-  .home-example-flow { grid-template-columns: 1fr; padding-top: 6rem; }
-  .home-example-connector { transform: rotate(90deg); }
-  .home-example-card, .home-example-ai { min-height: 0; }
-  .home-example-card h3 { margin: 2rem 0 1rem; }
   html body .home-scenario-slider .testimonial-slide { flex-basis: 50%; }
 }
 @media (max-width: 767px) {
   .home-example-head, html body .home-scenario-slider .testimonial-heading { grid-template-columns: 1fr; }
   .home-example-head p, .home-scenario-slider .testimonial-heading p { margin-left: 0; }
-  .home-example-foot { flex-direction: column; gap: .4rem; }
   html body .home-scenario-slider .testimonial-slide { flex-basis: 88%; }
   .home-scenario-controls > span { display: none; }
   .home-scenario-controls { justify-content: flex-end; }
@@ -1515,3 +1479,40 @@ html body .whitegate-home .faq-tab-link { display: block; width: 100%; cursor: p
   #gate-transition-preload.is-visible .gate-arrival-grid span { animation-duration: 1ms; animation-delay: 0ms !important; }
   #gate-transition-preload.is-visible .gate-preload-brand { animation-duration: 1ms; animation-delay: 0ms; }
 }
+
+/* Card numbers use the pixel face from the WhiteGate wordmark. */
+:is(.value-card-number, .faq-item-number, .philosophy-card-number, .document-card-number, .hiw-card-number, .capabilities-number, .home-scenario-number) { font-family: var(--font-family--font-pixel); font-weight: 400; letter-spacing: 0; }
+.home-scenario-number { margin-right: .6rem; font-size: 1.1em; }
+
+/* Softer home cards: separate tinted surfaces instead of joined outlines. */
+.whitegate-home .value-content { gap: 1rem; }
+.whitegate-home .value-slider { border: 0; background: transparent; }
+.whitegate-home .value-card { min-height: 28rem; border: 0; border-radius: 20px; background: #edf3f6; }
+.whitegate-home .value-card-description { height: auto !important; opacity: 1 !important; }
+.whitegate-home .value-card-tag { display: block; width: 100%; padding: 1rem 1.1rem; border-radius: 14px; background: #fff; color: #11171c; font-family: var(--font-family--font-family); font-size: 1rem; font-weight: 400; line-height: 1.45; letter-spacing: 0; text-transform: none; }
+html body .home-scenario-slider .home-scenario-card { border: 0; border-radius: 20px; }
+
+.founder-card.team-card-grid { display: block; }
+.founder-card .team-card { height: clamp(28rem, 46vw, 42rem); }
+.founder-card .team-card-center { border-radius: 24px; }
+.team-heading .team-desc-wrap { display: flex; flex-direction: column; align-items: flex-start; gap: 1.25rem; }
+.team-heading .team-desc { max-width: 46ch; margin: 0; font-size: 1.1rem; line-height: 1.5; }
+.team-heading .team-desc:first-child { color: var(--_color---neutral--grey-09); font-size: clamp(1.25rem, 1.8vw, 1.6rem); line-height: 1.4; }
+.team-heading .team-desc-wrap .button { margin-top: .75rem; }
+html body .mission-marquee .mission-process-grid { gap: 1rem; border: 0; background: transparent; }
+html body .mission-marquee .mission-process-item { border: 0 !important; border-radius: 20px; background: #edf3f6; box-shadow: none; }
+html body .mission-marquee .mission-process-item::before { display: none; }
+html body .mission-marquee .mission-process-item span { font-family: var(--font-family--font-family); font-size: .95rem; letter-spacing: 0; }
+/* The heading layer must not swallow the hover of the pixel grid behind it. */
+html body .section.header .header-inner-layout { pointer-events: none; }
+html body .section.header .header-inner-layout :is(a, button, input, label) { pointer-events: auto; }
+html body .contact-card-form { position: relative; overflow: visible; }
+html body .blog-card { border-radius: 24px; background: #edf3f6; overflow: hidden; }
+html body .blog-card .blog-card-border, html body .blog-card-date .text-splase, html body .blog-card .line-button-bottom-line { display: none; }
+html body :is(.blog-card-layout, .blog-card-image, .blog-card-content) { border: 0; }
+html body :is(.blog-collection-list, .cms-editorial-grid) { gap: 1.25rem; border: 0; background: transparent; }
+html body .blog-collection-item { border: 0; }
+html body .blog-tab-menu { gap: .5rem; border: 0; }
+html body .blog-tab-link { border: 0; border-radius: 999px; background: #edf3f6; }
+html body .blog-tab-link.w--current { background: #89cff0; }
+html body .blog-card .line-button { border: 0; }

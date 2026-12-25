@@ -11,211 +11,221 @@ export type ServicePage = {
 
 export const servicePages: ServicePage[] = [
   {
-    slug: "ozel-yazilim-gelistirme",
-    title: "Şirketinize özel AI uygulaması",
-    seoTitle: "Şirketinize Özel AI Uygulaması | WhiteGate AI",
-    description: "Ekibinizin müşteri taleplerini, şirket bilgisini ve yapılacak işleri tek yerden yöneteceği özel AI uygulamaları geliştiriyoruz.",
-    lead: "Müşteri talebi, şirket bilgisi ve yapılacak iş farklı yerlerde kalmasın. Ekibinizin açıp kullanacağı özel uygulamayı geliştiriyor; AI'ın hazırladığı bilgiyi doğru kişinin ekranına taşıyoruz.",
-    image: "/gate-assets/service-custom-app-v5.webp",
-    imageAlt: "İki kişinin bir iş uygulamasının adımlarını kâğıt üzerinde birlikte planlaması",
+    slug: "ai-agent-gelistirme",
+    title: "Şirketinizin ilk AI çalışanı",
+    seoTitle: "Yönetilen AI Çalışanı | WhiteGate AI",
+    description: "Ekibinizden iş alan, kullandığınız programlarda çalışan ve sonucu geri getiren AI çalışanı. 5 iş gününde kurar, her ay bakımını yaparız.",
+    lead: "Ekibinize katılan, mesajla iş alan ve kullandığınız programlarda çalışan bir AI çalışanı. Takibi, raporu ve hazırlığı üstlenir; karar gereken yerde size sorar. Kurulumu ve aylık bakımı biz yaparız.",
+    image: "/gate-assets/service-knowledge-agent-v2.webp",
+    imageAlt: "Bir ekip üyesinin kaynak belgeleri ve ürün bilgilerini karşılaştırması",
     sections: [
       {
-        heading: "Ekibinizin ekranında ne değişir?",
+        heading: "Ekibinizde neler yapar?",
         paragraphs: [
-          "Müşteri talebi geldiğinde ekip tek ekranda talebin durumunu, ilgili belgeleri, sorumlu kişiyi ve AI'ın hazırladığı özeti görür. Yapılan işlem kayda geçer; sıradaki kişi işi kaldığı yerden alır.",
-          "Uygulamayı ekibinizin kullandığı işe göre tasarlarız. Mevcut araçlar bu deneyimi sağlıyorsa onları uygulamaya bağlarız.",
+          "Ona bir ekip arkadaşına yazar gibi iş verirsiniz: “Geçen hafta teklif verdiklerimizden cevap gelmeyenleri çıkar, takip mesajlarını hazırla.” İşi yapar, sonucu ve sizden beklenen kararı geri getirir.",
+          "Düzenli işleri siz hatırlatmadan yürütür. Her sabah açık işleri özetler, geciken konuyu öne çıkarır.",
         ],
       },
       {
-        heading: "Neler geliştiriyoruz?",
-        paragraphs: ["İlk uygulamanın kapsamını seçilen işe göre belirleriz. Gereken ekranları ve bağlantıları birlikte geliştiririz."],
+        heading: "Hangi işleri üstlenebilir?",
+        paragraphs: [
+          "Üstleneceği işleri haritalama oturumunda sizinle birlikte seçeriz. Sık başlanan işler:",
+        ],
         bullets: [
-          "Web ve mobil iş uygulamaları",
-          "Operasyon, raporlama ve yönetim panelleri",
-          "Müşteri, teklif, belge ve teslimat portalları",
-          "Rol bazlı kurum içi araçlar",
-          "API, CRM, ERP ve veri kaynağı entegrasyonları",
+          "Teklif ve müşteri takibi",
+          "Gelen talepleri ayırma ve yanıt taslağı hazırlama",
+          "Geciken sipariş ve işleri bulma",
+          "Fatura, sipariş ve ödeme kayıtlarını karşılaştırma",
+          "Sabah özeti, haftalık rapor ve araştırma",
         ],
       },
       {
-        heading: "Planlıyoruz, geliştiriyoruz, kullanıma alıyoruz",
+        heading: "Karar kimde kalır?",
         paragraphs: [
-          "İlk uygulama henüz net değilse ayrı kapsamı ve bedeli olan AI Dönüşüm Planı ile kullanıcıları, bilgi kaynaklarını ve öncelikleri belirleriz. İhtiyaç netse doğrudan uygulama kapsamı ve teklifini hazırlarız.",
-          "Onaylanan uygulamayı gerçek iş örnekleriyle dener, gerekli erişimleri ve kullanım rehberini hazırlayıp ekiple günlük kullanıma alırız.",
+          "Dışarıya gidecek mesajları hazırlar ve onayınızı bekler. Fiyat, ödeme ve hassas müşteri kararları size gelir. Neyi kendi başına bitireceğini birlikte yazarız.",
         ],
       },
       {
-        heading: "Teslimde ne olur?",
+        heading: "Pakette neler var?",
         paragraphs: [
-          "Teklifte belirlenen çalışan uygulama, bağlantılar, kullanıcı erişimleri, gerçek iş denemeleri, kullanım rehberi ve ilk destek sınırı teslim edilir. Sonraki bakım ve yeni uygulamalar ayrıca kararlaştırılır.",
+          "Uzun süreli taahhüt yoktur; aylık çalışırız. Yeni departman ya da özel entegrasyon için ayrı teklif hazırlarız.",
+        ],
+        bullets: [
+          "İş akışı haritalama oturumu",
+          "Haritalama ve ilk ödemeden sonra 5 iş gününde kurulum",
+          "Sizin örneklerinizle deneme ve ekip kullanım oturumu",
+          "Aylık bakım, izleme ve küçük ayarlar",
+          "İş saatlerinde destek ve aylık rapor",
         ],
       },
     ],
   },
   {
     slug: "yapay-zeka-otomasyonu",
-    title: "AI ile belge ve e-posta işleri",
-    seoTitle: "Belge ve E-posta İşleri İçin AI Otomasyonu | WhiteGate AI",
-    description: "AI gelen belge ve e-postayı okur, gerekli bilgiyi çıkarır, yanıtı veya sonraki işlemi hazırlar; belirlediğiniz adımları otomatik yürütür.",
-    lead: "Her gelen belgeyi ve e-postayı baştan sona elle okumak zorunda kalmayın. AI gereken bilgiyi bulsun, işi sınıflandırsın ve uygun yanıtı ya da sonraki adımı hazırlasın.",
+    title: "Belge ve e-posta işleri",
+    seoTitle: "Belge ve E-posta İşlerini Üstlenen AI Çalışanı | WhiteGate AI",
+    description: "AI çalışanı gelen belge ve e-postayı okur, gerekli bilgiyi çıkarır, kaydı açar ve yanıtı onayınıza hazırlar.",
+    lead: "Her e-postayı ve belgeyi baştan sona okumak zorunda kalmayın. AI çalışanı gereken bilgiyi bulur, işi ayırır, yanıtı hazırlar ve önünüze getirir.",
     image: "/gate-assets/service-ai-work-v2.webp",
     imageAlt: "İş belgelerinin arasından incelenmek üzere bir sayfanın seçilmesi",
     sections: [
       {
         heading: "Günlük işte nasıl görünür?",
         paragraphs: [
-          "Yeni bir başvuru e-postası geldiğinde AI ekleri okur, eksik bilgiyi işaretler, kaydı açar ve ilgili kişiye kısa bir özet gönderir. Basit bir bilgi talebini belirlediğiniz sınırlar içinde doğrudan yanıtlayabilir.",
-          "Hangi adımın otomatik ilerleyeceğini, hangi işlemde ekibin onay vereceğini işinize göre birlikte belirleriz.",
+          "Yeni bir başvuru e-postası geldiğinde ekleri okur, eksik bilgiyi işaretler, kaydı açar ve ilgili kişiye kısa bir özet gönderir. Müşteriye gidecek yanıtı hazırlayıp onaya sunar.",
         ],
       },
       {
-        heading: "Uygulanabilecek iş akışları",
-        paragraphs: ["Her otomasyon gerçek bir giriş, karar, çıktı ve istisna yoluna bağlanır."],
+        heading: "Devredebileceğiniz işler",
+        paragraphs: [
+          "Haritalamada bu listeden sizin için en çok vakit alanı seçerek başlarız.",
+        ],
         bullets: [
-          "Belge okuma, alan çıkarma ve kontrol",
-          "E-posta sınıflandırma ve doğru sorumluya yönlendirme",
+          "Belge okuma, bilgi çıkarma ve kontrol",
+          "E-postaları ayırma ve doğru kişiye iletme",
           "Teklif, form ve başvuru ön değerlendirmesi",
-          "CRM kaydı, görev açma ve bildirim",
-          "Rapor taslağı hazırlama ve insan onayına sunma",
+          "CRM kaydı ve görev açma",
+          "Rapor taslağı hazırlama",
         ],
       },
       {
         heading: "Karar ve kontrol kimde kalır?",
         paragraphs: [
-          "Uygulamanın hangi bilgiye erişeceği, hangi işlemde duracağı ve kimin onay vereceği kapsamda yazılır. Eksik veri ve istisnalar gerçek örneklerle denenir.",
-          "Teklifte kararlaştırılan kayıtlarda girdi, hazırlanan çıktı ve onay adımı görülebilir olur.",
+          "Hangi bilgiye erişeceğini, hangi işlemde duracağını ve kimin onay vereceğini kurulumdan önce yazarız. Eksik ya da belirsiz bir şey gördüğünde tahmin etmek yerine size sorması için kurarız.",
         ],
       },
       {
-        heading: "Neyi teslim ederiz?",
+        heading: "Nasıl başlar?",
         paragraphs: [
-          "Seçilen işi yapan uygulamayı, gerekli ve mümkün olan araç bağlantılarını, hata ve insan onayı yolunu, gerçek görev denemelerini ve ekibin kullanım rehberini birlikte teslim ederiz. Bağlantılar mevcut araçların erişim koşullarına göre kapsamlandırılır.",
-        ],
-      },
-    ],
-  },
-  {
-    slug: "ai-agent-gelistirme",
-    title: "Şirket bilginizle çalışan AI agent",
-    seoTitle: "Şirket Bilginizle Çalışan AI Agent | WhiteGate AI",
-    description: "Şirket belgelerinde ve bağlı araçlarda bilgi bulan, müşteri veya çalışan sorularını yanıtlayan, belirli görevleri yürüten AI agentlar geliştiriyoruz.",
-    lead: "Ürün kataloğunuzda, şirket belgelerinizde ve kullandığınız araçlarda arama yapabilen bir AI agent geliştirelim. Soruyu anlasın, doğru kaynağı bulsun ve göreve göre yanıt versin ya da işi ekibinize taşısın.",
-    image: "/gate-assets/service-knowledge-agent-v2.webp",
-    imageAlt: "Bir ekip üyesinin kaynak belgeleri ve ürün bilgilerini karşılaştırması",
-    sections: [
-      {
-        heading: "Agent ekibiniz için ne yapar?",
-        paragraphs: [
-          "Satış ekibi bir ürün sorusu aldığında agent onaylı katalogdan bilgiyi bulur, kaynağını gösterir ve yanıt hazırlar. İsterseniz yanıt önce çalışana gelir; uygun sorularda belirlediğiniz sınırlar içinde müşteriye doğrudan da gidebilir.",
-          "İlk görev ve kullanıcısı belli değilse uygun uygulamayı planlarız. İhtiyaç netse doğrudan agentın kapsamını ve teklifini çıkarırız.",
-        ],
-      },
-      {
-        heading: "Agent hangi parçalarla çalışır?",
-        paragraphs: ["Agentı tek bir somut görevle başlatırız. Görevin gerektirdiği bilgi kaynaklarını, araçları ve işlem sınırlarını bağlarız."],
-        bullets: [
-          "Kurumsal doküman ve bilgi kaynakları",
-          "CRM, ERP, e-posta ve görev sistemleri",
-          "Göreve ve veri koşullarına uygun model sağlayıcısı",
-          "Araç çağrıları, rol bazlı yetkiler ve veri filtreleri",
-          "İnsan onayı, hata kuyruğu ve işlem kayıtları",
-        ],
-      },
-      {
-        heading: "Ekip hangi kararı elinde tutar?",
-        paragraphs: [
-          "Agentın ne zaman cevap vermemesi, ne zaman açıklama istemesi ve hangi işlemleri onaya göndermesi gerektiği kabul testleriyle belirlenir.",
-          "Sık gelen bilgi soruları otomatik yanıtlanabilir. Para, erişim veya hassas müşteri kararı içeren adımlarda onay ve kayıt sınırlarını ayrıca kurarız.",
-        ],
-      },
-      {
-        heading: "Canlı kullanıma nasıl geçer?",
-        paragraphs: [
-          "Gerçek görevlerle deneme yapar, çıktıyı ekiple kontrol eder, kullanım rehberini ve ilk destek sorumlusunu netleştiririz. Bakım ve yeni görevler gerekiyorsa ayrıca kapsamlandırılır.",
+          "Birkaç gerçek e-posta ve belge örneği verirsiniz. AI çalışanını bu örneklerle dener, sonucu birlikte kontrol eder, sonra günlük işe alırız. Sonrasında her ay izler ve ayarlarız.",
         ],
       },
     ],
   },
   {
     slug: "sistem-entegrasyonu",
-    title: "Mevcut araçlarınıza AI bağlantısı",
-    seoTitle: "Mevcut İş Araçlarına AI Entegrasyonu | WhiteGate AI",
-    description: "AI uygulamanızı CRM, e-posta, belge ve diğer iş araçlarınıza bağlıyoruz; gereken bilgiyi alıp sonucu doğru yere taşımasını sağlıyoruz.",
-    lead: "AI uygulaması şirketinizdeki işi görebilsin. CRM'deki kaydı, e-postadaki talebi ve dosyalardaki bilgiyi gerektiği yerde bir araya getirip sonucu kullandığınız araca taşıyalım.",
+    title: "Kullandığınız araçlarda çalışır",
+    seoTitle: "CRM, E-posta ve Dosyalarınızda Çalışan AI | WhiteGate AI",
+    description: "AI çalışanınızı CRM, e-posta, takvim ve dosyalarınıza bağlarız. Bilgiyi oradan alır, sonucu yine oraya yazar.",
+    lead: "Yeni bir program öğrenmenize gerek yok. AI çalışanı CRM’deki kaydı, e-postadaki talebi ve dosyalardaki bilgiyi bir araya getirir; sonucu kullandığınız araca yazar.",
     image: "/gate-assets/service-connected-tools-v3.webp",
     imageAlt: "Çalışanın iş uygulaması, veri tablosu ve belgeyi birlikte incelemesi",
     sections: [
       {
-        heading: "Bağlantı günlük işte neyi değiştirir?",
+        heading: "Günlük işte ne değişir?",
         paragraphs: [
-          "Müşteri talebi CRM'de açıldığında ilgili belge, sorumlu kişi ve son yazışma uygulamada görünür. AI bunlardan özet hazırlar; sonuç doğru kayda veya ilgili kişiye gider.",
-          "Önce hangi kaydın esas alınacağını, hangi bilginin aktarılacağını ve bağlantı kesilirse işin nasıl sürdürüleceğini belirleriz.",
+          "Bir talep geldiğinde ilgili belgeyi, sorumlu kişiyi ve son yazışmayı AI çalışanı bulur. Siz programlar arasında kopyala yapıştır yapmazsınız; özet ve hazırlanan iş önünüze gelir.",
         ],
       },
       {
-        heading: "Bağladığımız sistem türleri",
-        paragraphs: ["Bağlanacak araçları markalara göre değil, seçilen uygulamanın yapacağı işe göre belirleriz. Gerçek bağlantı imkânı ilgili araçların erişim ve API koşullarına bağlıdır."],
+        heading: "Nerelere bağlanır?",
+        paragraphs: [
+          "Bağlantılar aracın sunduğu imkâna ve verdiğiniz yetkiye bağlıdır. Hazır bağlantısı olmayan araçları haritalamada ayrıca inceleriz.",
+        ],
         bullets: [
           "CRM ve ERP sistemleri",
           "E-posta, takvim ve mesajlaşma araçları",
-          "Doküman, dosya ve form kaynakları",
-          "REST API, webhook ve veri tabanları",
-          "Raporlama, dashboard ve bildirim servisleri",
+          "Google Drive ve benzeri dosya alanları",
+          "Tablolar, formlar ve veri tabanları",
+          "Tarayıcıdan kullandığınız uygun programlar",
         ],
       },
       {
         heading: "Erişim ve hata durumunda ne olur?",
         paragraphs: [
-          "Kimlik doğrulama, erişim yetkisi, veri alanı eşleştirmesi ve hassas bilgi sınırları kurulumun parçasıdır.",
-          "Başarısız aktarımın nasıl fark edileceği ve kimin müdahale edeceği teklifte tanımlanır. Gereken yerde tekrar deneme, uyarı ve manuel işlem yolu kurulur.",
+          "AI çalışanı yalnız yetki verdiğiniz hesapları kullanır. Hangi hesabın neye eriştiğini yazılı tutarız.",
+          "Bir bağlantı kesildiğinde sorunu gidermek aylık bakımın parçasıdır.",
         ],
       },
       {
-        heading: "Teslim ve kullanıma alma",
+        heading: "Kiminle konuşursunuz?",
         paragraphs: [
-          "Bağlantıyı gerçek iş senaryolarıyla doğrular, veri alanlarını ve yetkileri kontrol ederiz. Kullanıcılar bağlantının ürettiği bilgiyi nerede göreceğini ve hata halinde kime başvuracağını bilir.",
+          "Ekibiniz hangi mesajlaşma kanalını kullanıyorsa onu birlikte seçeriz: WhatsApp, Telegram, Slack, Teams ya da e-posta. İş vermek için mesaj yazmanız yeterlidir.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "ozel-yazilim-gelistirme",
+    title: "Şirketinize özel projeler",
+    seoTitle: "Şirketinize Özel AI Uygulaması | WhiteGate AI",
+    description: "AI çalışanı paketine sığmayan ihtiyaçlar için ekibinizin kullanacağı özel uygulama, panel ve entegrasyonları ayrı teklifle geliştiririz.",
+    lead: "Çoğu ihtiyaç AI çalışanıyla çözülür. Ekibinizin ayrı bir ekrana, panele ya da özel bir entegrasyona ihtiyacı varsa bunu kapsamı ve bedeli belli ayrı bir proje olarak geliştiririz.",
+    image: "/gate-assets/service-custom-app-v5.webp",
+    imageAlt: "İki kişinin bir iş uygulamasının adımlarını kâğıt üzerinde birlikte planlaması",
+    sections: [
+      {
+        heading: "Ne zaman özel proje gerekir?",
+        paragraphs: [
+          "Birden fazla kişinin aynı ekranda çalışması, müşterilerinizin giriş yapacağı bir portal ya da kullandığınız programda bulunmayan bir işlem gerektiğinde.",
+        ],
+      },
+      {
+        heading: "Neler geliştiriyoruz?",
+        paragraphs: [
+          "Kapsamı seçilen işe göre belirler, gereken ekranları ve bağlantıları birlikte netleştiririz.",
+        ],
+        bullets: [
+          "Telefonu açan ya da web sitenizde yanıt veren AI asistanları",
+          "Web ve mobil iş uygulamaları",
+          "Operasyon, raporlama ve yönetim panelleri",
+          "Müşteri, teklif, belge ve teslimat portalları",
+          "Şirket içi araçlar",
+          "API, CRM ve ERP entegrasyonları",
+        ],
+      },
+      {
+        heading: "Nasıl ilerler?",
+        paragraphs: [
+          "Ücretsiz danışmanlıkta ihtiyacı konuşur, ardından kapsamı, takvimi ve bedeli yazan bir teklif hazırlarız. Onayınızla geliştirmeye başlar, gerçek iş örneklerinizle deneriz.",
+        ],
+      },
+      {
+        heading: "Teslimde ne olur?",
+        paragraphs: [
+          "Çalışan uygulamayı, bağlantıları ve kullanıcı erişimlerini teklifteki kapsamla teslim ederiz. Sonraki bakımın kapsamı da teklifte yazılır.",
         ],
       },
     ],
   },
   {
     slug: "n8n-otomasyon",
-    title: "n8n Otomasyon",
-    seoTitle: "n8n Otomasyon ve AI Bağlantıları | WhiteGate AI",
-    description: "Uygun işlerde n8n ile AI uygulaması, e-posta, CRM ve belgeler arasında görev ve onay bağlantıları kuruyoruz.",
-    lead: "Seçilen iş için uygunsa n8n ile AI uygulamasını mevcut araçlarınıza bağlarız. Bilgi bir yerden gelir, gerekli işlem hazırlanır, karar gereken noktada ekibiniz devreye girer.",
+    title: "Düzenli işler ve otomasyon",
+    seoTitle: "n8n Otomasyon ve Zamanlanmış AI İşleri | WhiteGate AI",
+    description: "Her gün, her hafta ya da bir olay olduğunda kendiliğinden yürüyen işler: sabah özeti, takip, kontrol ve uyarı. Mevcut n8n akışlarınızı da değerlendiririz.",
+    lead: "Bazı işlerin sorulmadan yapılması gerekir. AI çalışanı sabah özetini, haftalık raporu ve takip listesini zamanı geldiğinde hazırlar.",
     image: "/gate-assets/whitegate-outputs/workflow.png",
     imageAlt: "n8n iş akışı otomasyonu ve entegrasyon örneği",
     sections: [
       {
-        heading: "n8n ekibinize nasıl hizmet eder?",
+        heading: "Düzenli bir iş nasıl yürür?",
         paragraphs: [
-          "Örneğin bir form gönderildiğinde n8n kaydı ilgili araca taşır, AI'a özet hazırlatır ve sonucu kontrol edecek kişiye iletir. Çalışan onayladıktan sonra sonraki adım çalışır.",
-          "n8n yalnızca uygun işlerde seçilir. Bağlantıların erişimi, veri koşulları ve bakım sorumluluğu teknoloji kararından önce değerlendirilir.",
+          "Örneğin her sabah 09.00’da açık teklifleri kontrol eder, cevap gelmeyenleri listeler ve takip mesajlarını hazırlar. Siz onaylarsınız, iş ilerler.",
         ],
       },
       {
-        heading: "Kurulabilecek n8n akışları",
-        paragraphs: ["Bunlar olası uygulamalardır; hangi işin kurulacağı kapsamda seçilir."],
+        heading: "Kurulabilecek rutinler",
+        paragraphs: [
+          "Bunlar örnektir; size uygun olanları haritalamada seçeriz.",
+        ],
         bullets: [
-          "Form veya e-postadan CRM kaydı ve görev oluşturma",
-          "Belge işleme ve AI destekli sınıflandırma",
-          "Teklif, onay ve teslimat bildirimleri",
-          "API verisini dönüştürme ve sistemler arasında aktarma",
-          "Zamanlanmış rapor, uyarı ve kontrol akışları",
+          "Sabah özeti ve haftalık rapor",
+          "Cevapsız teklif ve müşteri takibi",
+          "Geciken iş ve eksik belge kontrolü",
+          "Rakip ve sektör takibi",
+          "Formdan CRM kaydı ve görev oluşturma",
         ],
       },
       {
-        heading: "Kontrol ve hata yolu",
+        heading: "n8n kullanıyorsanız",
         paragraphs: [
-          "Erişim yetkileri, hata uyarıları ve tekrar deneme yolu seçilen işin gereğine göre kurulup gerçek örneklerle kontrol edilir.",
-          "Kritik kararlarda insan onayı ve işlem kaydı kapsamda açıkça tanımlanır.",
+          "Çalışan n8n akışlarınızı bozmayız. Hangisinin aynen kalacağına, hangisini AI çalışanının üstlenebileceğine haritalamada birlikte karar veririz.",
         ],
       },
       {
-        heading: "Ekibinize ne teslim edilir?",
+        heading: "Bir şey aksarsa?",
         paragraphs: [
-          "Onaylanan otomasyon, bağlantı ve yetki listesi, hata halinde izlenecek yol ve kullanım notları teslim edilir. İlk kullanımdaki destek sınırı teklifte yazılır; sürekli bakım gerekiyorsa ayrıca kararlaştırılır.",
+          "Rutinleri izlemek, aksayanı düzeltmek ve küçük ayarları yapmak aylık bakımın parçasıdır.",
         ],
       },
     ],

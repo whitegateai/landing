@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "WhiteGate — AI Dönüşümü ve AI Uygulamaları";
+export const alt = "WhiteGate — Şirketinizin İlk AI Çalışanı";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -21,10 +21,10 @@ export function socialImage(english = false) {
     >
       <div style={{ display: "flex", fontSize: 36, fontWeight: 700 }}>WhiteGate</div>
       <div style={{ display: "flex", maxWidth: 930, fontSize: 70, lineHeight: 1.04, letterSpacing: "-3px", fontWeight: 700 }}>
-        {english ? "We take your company into the AI era." : "Şirketinizi AI çağına taşıyoruz."}
+        {english ? "Your company's first AI employee." : "Şirketinizin ilk AI çalışanı."}
       </div>
       <div style={{ display: "flex", justifyContent: "space-between", fontSize: 24 }}>
-        <span>{english ? "we plan → we build → we launch" : "planlıyoruz → geliştiriyoruz → kullanıma alıyoruz"}</span>
+        <span>{english ? "we map → we set up → we run" : "haritalıyoruz → kuruyoruz → yanınızdayız"}</span>
         <span>whitegateai.com</span>
       </div>
     </div>,

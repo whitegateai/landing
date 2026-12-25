@@ -79,7 +79,7 @@ export default function Page() {
                   <li>Onaydan sonra teslim görevlerini kimin açacağı belli mi?</li>
                   <li>Geciken iş ve teslim tarihi için kime haber verileceği tanımlı mı?</li>
                 </ul>
-                <p>Bu soruların yanıtı netleşince mevcut araçlarla başlayıp gereken bağlantıları kurabilirsiniz. WhiteGate, uygun ilk uygulamayı belirler, geliştirir ve ekibinizle günlük kullanıma alır. <a href="/hizmetler">Hizmet yaklaşımını inceleyin</a> veya <a href="/iletisim">uygunluk görüşmesi isteyin</a>.</p>
+                <p>Bu soruların yanıtı netleşince mevcut araçlarla başlayıp gereken bağlantıları kurabilirsiniz. WhiteGate bu takibi üstlenecek AI çalışanını kurar ve her ay bakımını yapar. <a href="/hizmetler">Hizmet yaklaşımını inceleyin</a> veya <a href="/iletisim">ücretsiz AI danışmanlığı isteyin</a>.</p>
               </div>
             </article>
           </div></div></div>

@@ -24,20 +24,20 @@ async function getMachineDocumentSource(path: string): Promise<MachineDocument |
       sections: [
         { title: "WhiteGate ne yapar?", paragraphs: [canonicalHomePageContent.heroDescription] },
         { title: "Nasıl çalışıyoruz?", items: [
-          { title: "Planlıyoruz", text: "İlk uygulama belirsizse ayrı kapsamı ve bedeli olan AI Dönüşüm Planı hazırlarız. İhtiyaç netse doğrudan uygulama kapsamı ve teklifine geçeriz." },
-          { title: "Geliştiriyoruz", text: "Size özel AI uygulamaları ve agentlar geliştiriyoruz. Şirket bilgilerinizle çalışmasını sağlıyor, gereken araçlara bağlıyor ve gerçek işlerle deniyoruz." },
-          { title: "Kullanıma alıyoruz", text: "Ekibe uygulamayı kendi işleri üzerinde kullanmayı gösterir, günlük kullanımı başlatır ve ilk sorunları gideririz. Kullanım rehberi ve ilk destek teklifteki kapsamla teslim edilir. Sonraki bakım ve yeni uygulamalar ayrıca kararlaştırılır." },
+          { title: "Haritalıyoruz", text: "Ücretsiz danışmanlık ve yol haritasından sonra AI çalışanının işlerini, kullanacağı bilgiyi ve onay kurallarını birlikte yazarız." },
+          { title: "Kuruyoruz", text: "Haritalama ve ilk ödemeden sonra 5 iş gününde kurar, araçlarınıza bağlar ve sizin örneklerinizle deneriz. Eksik erişimler bu süreyi durdurur." },
+          { title: "Yanınızdayız", text: "Her ay izleme, düzeltme, küçük ayarlar, iş saatlerinde destek ve aylık rapor bizdedir. Uzun süreli taahhüt yoktur." },
         ] },
         { title: "Hizmetler", items: servicePages.map(service => ({ title: service.title, text: service.description, href: `/ai/hizmetler/${service.slug}` })) },
-        { title: "Örnek uygulamalar", paragraphs: ["Örnek senaryoları inceleyin; her uygulamanın görevi ve insan onayı sınırı ayrı tanımlanır."], items: [{ title: "Örnek senaryolar", href: "/ai/senaryolar" }] },
-        { title: "Yayınlar", items: [{ title: "WhiteGate yayınları", text: "AI dönüşümü ve uygulamalarına dair yazılar. Yayınların tam metinleri Human sitededir.", href: "/yayinlar" }] },
+        { title: "Örnek uygulamalar", paragraphs: ["Örnek senaryoları inceleyin; her işin sınırı ve insan onayı haritalamada yazılır."], items: [{ title: "Örnek senaryolar", href: "/ai/senaryolar" }] },
+        { title: "Yayınlar", items: [{ title: "WhiteGate yayınları", text: "Şirketlerde AI kullanımına dair yazılar. Yayınların tam metinleri Human sitededir.", href: "/yayinlar" }] },
         { title: "İlk adım", paragraphs: [canonicalHomePageContent.ctaLead + " " + canonicalHomePageContent.ctaWords[0] + " " + canonicalHomePageContent.ctaTail], items: [{ title: canonicalHomePageContent.ctaButtonLabel, href: "/iletisim" }] },
       ],
     };
   }
   if (path === "hizmetler") return {
     title: "Hizmetler", description: canonicalHomePageContent.seoDescription, humanPath: "/hizmetler",
-    sections: [{ title: "AI uygulamaları ve bağlantılar", items: servicePages.map(service => ({ title: service.title, text: service.description, href: `/ai/hizmetler/${service.slug}` })) }],
+    sections: [{ title: "AI çalışanı ve üstlendiği işler", items: servicePages.map(service => ({ title: service.title, text: service.description, href: `/ai/hizmetler/${service.slug}` })) }],
   };
   if (path.startsWith("hizmetler/")) {
     const service = servicePages.find(item => `hizmetler/${item.slug}` === path);
@@ -48,7 +48,7 @@ async function getMachineDocumentSource(path: string): Promise<MachineDocument |
     const home = await getResolvedHomePageContent();
     return { title: "Örnek senaryolar", description: "Bunlar olası uygulama senaryolarıdır; tamamlanmış müşteri projesi veya gerçekleşmiş sonuç iddiası taşımaz.", humanPath: "/vaka-analizleri", sections: home.scenarioCards.map(card => ({ title: `${card.team} / ${card.title}`, paragraphs: [card.text, card.steps], items: [{ title: "Senaryonun Human sayfası", href: card.href }] })) };
   }
-  if (path === "iletisim") return { title: "İletişim", description: canonicalHomePageContent.ctaLead + " " + canonicalHomePageContent.ctaWords[0] + " " + canonicalHomePageContent.ctaTail, humanPath: "/iletisim", sections: [{ title: "Uygunluk Görüşmesi", items: [{ title: machineEmail, href: `mailto:${machineEmail}` }, { title: "İletişim formunu aç", href: "/iletisim" }] }] };
+  if (path === "iletisim") return { title: "İletişim", description: canonicalHomePageContent.ctaLead + " " + canonicalHomePageContent.ctaWords[0] + " " + canonicalHomePageContent.ctaTail, humanPath: "/iletisim", sections: [{ title: "Ücretsiz AI Danışmanlığı", items: [{ title: machineEmail, href: `mailto:${machineEmail}` }, { title: "İletişim formunu aç", href: "/iletisim" }] }] };
   return null;
 }
 
@@ -61,7 +61,7 @@ export async function getMachineDocument(path: string, locale: Locale = "tr"): P
     section.title = section.title.split(" / ").map(part => translate(part, locale)).join(" / ");
   });
   if (locale === "en" && (path === "home" || path === "iletisim")) {
-    const introduction = "Let's find the first real job AI can do in your company.";
+    const introduction = "Let's choose your AI employee's first job together.";
     if (path === "iletisim") document.description = introduction;
     else document.sections.find(section => section.title === "First step")?.paragraphs?.splice(0, 1, introduction);
   }

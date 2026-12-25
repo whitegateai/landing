@@ -6,8 +6,8 @@ import { createPageMetadata } from "@/lib/seo";
 import { getCaseStudies } from "@/sanity/lib/editorial";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "AI Uygulama Senaryoları | WhiteGate AI",
-  description: "Bir AI uygulaması şirketinizde hangi işi üstlenebilir? Ürün bilgisi asistanı, teklif takibi, operasyon paneli ve araç bağlantısı için örnek senaryolar.",
+  title: "AI Çalışanı İçin Örnek İşler | WhiteGate AI",
+  description: "AI çalışanı şirketinizde hangi işi üstlenebilir? Teklif takibi, müşteri soruları, sabah raporu ve gelen talepler için örnek senaryolar.",
   path: "/vaka-analizleri",
 });
 

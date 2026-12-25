@@ -72,7 +72,7 @@ export default function Page() {
                   <li>Hangi işlemlere kendi başına izin verileceği yazılı mı?</li>
                   <li>Yanlış yanıt veya işlem nasıl fark edilip düzeltilecek?</li>
                 </ol>
-                <p>Yanıtlar ilk görevi ve sınırlarını belirler. WhiteGate, uygun uygulamayı seçer, gerekli bağlantıları geliştirir ve ekibinizle gerçek talep örneklerinde kullanıma alır. <a href="/hizmetler">Hizmetleri inceleyin</a> veya <a href="/iletisim">işinizi anlatın</a>.</p>
+                <p>Yanıtlar ilk görevi ve sınırlarını belirler. WhiteGate bu sınırlarla çalışan bir AI çalışanı kurar, araçlarınıza bağlar ve her ay bakımını yapar. <a href="/hizmetler">Hizmetleri inceleyin</a> veya <a href="/iletisim">işinizi anlatın</a>.</p>
               </div>
             </article>
           </div></div></div>

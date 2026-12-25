@@ -1,0 +1,101 @@
+.mini {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+  pointer-events: auto;
+}
+
+.figure {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 6;
+  background-position: 0 0;
+  background-repeat: no-repeat;
+  background-size: 400% 100%;
+  filter: drop-shadow(3px 4px 0 rgb(23 33 46 / 14%));
+  transform-origin: 50% 100%;
+  animation: breathe 2.4s ease-in-out var(--delay, 0s) infinite;
+}
+
+/* Attention: the agent waves. */
+.mini:hover .figure { animation: wave .44s steps(1) infinite; }
+
+.bubble {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  z-index: 2;
+  padding: .4rem .6rem;
+  border: 1px solid rgb(23 33 46 / 80%);
+  border-radius: 4px;
+  background: #fff;
+  box-shadow: 4px 4px 0 rgb(23 33 46 / 14%);
+  color: #17212e;
+  font: 500 .78rem/1.3 var(--font-family--font-pixel), sans-serif;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 4px);
+  transition: opacity .2s ease, transform .2s ease;
+}
+
+.mini:hover .bubble,
+.talking .bubble { opacity: 1; transform: translate(-50%, 0); }
+
+.crowd {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.crowd .mini { position: absolute; transform: translate(-50%, -50%); }
+
+.doorRow {
+  position: absolute;
+  right: max(1.5rem, calc((100% - 80rem) / 2 + 2rem));
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  align-items: flex-end;
+  gap: 2.5rem;
+  pointer-events: none;
+}
+
+.doorRow .mini:not(.talking) .bubble { bottom: calc(100% + 40px); }
+
+.buddy {
+  position: absolute;
+  right: 2rem;
+  bottom: calc(100% - 10px);
+  z-index: 3;
+}
+
+.buddy .bubble {
+  left: auto;
+  right: calc(100% + 8px);
+  bottom: 30%;
+  transform: none;
+}
+
+.running .figure { animation: stride .32s steps(1) var(--delay, 0s) infinite; }
+:global([data-moving="false"]) .running .figure { animation: none; }
+
+/* Frames sit at 0, 33.333, 66.667 and 100 percent of the sheet. */
+@keyframes breathe { 50% { transform: scale(1.02, .975); } }
+@keyframes stride { 0% { background-position: 33.333% 0; } 50% { background-position: 66.667% 0; } }
+@keyframes wave { 0% { background-position: 100% 0; } 50% { background-position: 0 0; } }
+
+@media (max-width: 767px) {
+  .crowd .wide { display: none; }
+  .crowd .phone { transform: translate(-50%, -50%) scale(.7); }
+  .doorRow { gap: 0; right: .5rem; zoom: .52; }
+  .doorRow .mini:not(.talking) { display: none; }
+  .doorRow .mini .bubble { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .figure, .running .figure { animation: none; }
+  .mini:hover .figure { animation: none; background-position: 100% 0; }
+  .bubble { transition: none; }
+}

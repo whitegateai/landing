@@ -6,7 +6,7 @@ import { createPageMetadata } from "@/lib/seo";
 import { getBlogPosts } from "@/sanity/lib/editorial";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "AI Dönüşümü ve AI Uygulamaları Rehberleri | WhiteGate",
+  title: "Şirketler İçin AI Rehberleri | WhiteGate AI",
   description: "Şirketiniz için ilk AI uygulaması nasıl seçilir, AI agent ne zaman gerekir, tekliften teslime takip nasıl kurulur? Somut WhiteGate rehberleri.",
   path: "/yayinlar",
 });

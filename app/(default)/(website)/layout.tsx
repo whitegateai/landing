@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { GatePageScripts } from "@/components/gate/GatePageScripts";
 import { SiteModeSwitch } from "@/components/gate/SiteModeSwitch";
+import { EasterEgg } from "@/components/gate/EasterEgg";
 import { MobileNavigation } from "@/components/gate/MobileNavigation";
 import { localizeTree } from "@/lib/localize-tree";
 import { getLocale } from "@/lib/locale-server";
@@ -10,7 +11,7 @@ import "../../globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "WhiteGate AI | Şirketler için AI Dönüşümü",
+  title: "WhiteGate AI | Şirketinizin İlk AI Çalışanı",
   description: DEFAULT_DESCRIPTION,
   alternates: { canonical: "./" },
   applicationName: "WhiteGate AI",
@@ -53,6 +54,7 @@ export default function WebsiteLayout({ children }: Readonly<{ children: ReactNo
       <GatePageScripts />
       {children}
       <MobileNavigation />
+      <EasterEgg />
       <SiteModeSwitch mode="human" />
     </>
   ), getLocale());

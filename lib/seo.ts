@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const SITE_URL = "https://www.whitegateai.com";
 export const SITE_NAME = "WhiteGate AI";
 export const DEFAULT_DESCRIPTION =
-  "WhiteGate şirketlerin AI dönüşümünü planlar; size özel AI uygulamaları ve agentlar geliştirir, kullandığınız araçlara bağlar ve ekibinizle kullanıma alır.";
+  "WhiteGate, şirketinize kullandığınız araçlarda çalışan bir AI çalışanı kurar ve her ay bakımını yapar. Takibi, raporu ve hazırlığı devredin; karar sizde kalsın.";
 
 export function createPageMetadata({
   title,
@@ -49,12 +49,6 @@ export const organizationJsonLd = {
       description: DEFAULT_DESCRIPTION,
       areaServed: { "@type": "Country", name: "Türkiye" },
       employee: [
-        {
-          "@type": "Person",
-          name: "Oluş Emre Demir",
-          jobTitle: "Yazılım Geliştirme ve Operasyonel Tasarım",
-          sameAs: "https://www.linkedin.com/in/olusemre/",
-        },
         {
           "@type": "Person",
           name: "Veysel Başdemir",

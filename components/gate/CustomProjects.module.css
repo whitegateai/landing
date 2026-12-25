@@ -1,0 +1,24 @@
+.home { padding-block: clamp(3.5rem, 6vw, 6rem); }
+.panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); margin-top: 2.5rem; padding: clamp(1.5rem, 5vw, 5rem); border-radius: 28px; background: linear-gradient(90deg, rgba(222, 239, 248, .94) 20%, rgba(222, 239, 248, .5)), url('/gate-assets/first-decision-cloud-v1.webp') center / cover no-repeat; color: #11171c; }
+.intro { display: flex; flex-direction: column; align-items: flex-start; }
+.intro h2 { max-width: 14ch; margin: 0; }
+.lead { max-width: 48ch; margin: 1.5rem 0 2rem; font-size: 1.1rem; line-height: 1.5; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: auto; }
+.more { color: #11171c; text-decoration: underline; text-underline-offset: .3em; }
+.more:focus-visible, .item summary:focus-visible { outline: 2px solid #176287; outline-offset: 3px; }
+.list { display: grid; align-content: start; gap: .6rem; }
+.item { border-radius: 18px; background: rgba(255, 255, 255, .86); }
+.item summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.2rem 1.4rem; border-radius: 18px; font-size: clamp(1.15rem, 1.6vw, 1.4rem); font-weight: 500; line-height: 1.25; list-style: none; cursor: pointer; }
+.item summary::-webkit-details-marker { display: none; }
+.item i { position: relative; flex: none; width: 1rem; height: 1rem; }
+.item i::before, .item i::after { content: ''; position: absolute; inset: 6px 0; background: #176287; }
+.item i::after { transform: rotate(90deg); transition: transform .2s ease; }
+.item[open] i::after { transform: rotate(0); }
+.item p { max-width: 52ch; margin: 0; padding: 0 1.4rem 1.4rem; line-height: 1.5; }
+.compact { padding-block: 2.5rem 3rem; }
+.compact h2 { margin: 0; font-size: clamp(1.6rem, 2.6vw, 2.25rem); font-weight: 500; line-height: 1.15; }
+.compact .lead { margin: 1rem 0 1.5rem; }
+.compact .item { background: #e9f3f8; }
+.compact .actions { margin-top: 1.75rem; }
+@media (max-width: 767px) { .panel { grid-template-columns: 1fr; border-radius: 22px; } .actions { margin-top: 0; } }
+@media (prefers-reduced-motion: reduce) { .item i::after { transition: none; } }

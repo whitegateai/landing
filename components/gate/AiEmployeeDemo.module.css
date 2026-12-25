@@ -1,0 +1,58 @@
+.demo { position: relative; isolation: isolate; overflow: hidden; border-radius: 28px; padding: clamp(1rem, 4vw, 4rem) clamp(1rem, 3vw, 3rem) 1.25rem; background: url('/gate-assets/application-cloud-slit-v2.webp') center / cover no-repeat; }
+.grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr); gap: 1rem; align-items: stretch; }
+.card { display: flex; min-height: 26rem; flex-direction: column; padding: 1.5rem; border-radius: 20px; background: rgba(255, 255, 255, .88); color: #11171c; }
+.label { margin: 0; font-size: 1.15rem; font-weight: 600; line-height: 1.3; }
+.hint, .empty { margin: .35rem 0 0; color: #4c5a64; line-height: 1.45; }
+.asks { display: grid; gap: .6rem; margin-top: auto; padding-top: 1.5rem; }
+.ask { width: 100%; padding: .95rem 1.1rem; border: 0; border-radius: 16px 16px 4px 16px; background: #e3eef4; color: #11171c; font: inherit; line-height: 1.35; text-align: left; cursor: pointer; transition: background .2s ease, color .2s ease; }
+.ask:hover { background: #cfe4ef; }
+.ask[aria-pressed="true"] { background: #11171c; color: #fff; }
+.ask:focus-visible, .approve:focus-visible { outline: 2px solid #176287; outline-offset: 3px; }
+
+.employee { padding: .75rem .75rem 1.5rem; background: #fff; }
+.employeeHead, .steps { padding-inline: .75rem; }
+.screen { display: grid; height: 15.5rem; place-items: end center; overflow: hidden; border-radius: 14px; background: #bfe3f7; transition: background-color .35s ease; }
+.screen_waiting { background: #ffe3a1; }
+.screen_done { background: #c9ecb4; }
+.agent { width: 12rem; margin-bottom: .35rem; transform-origin: 50% 100%; transition: transform .25s ease-out; }
+.sprite { display: block; width: 100%; aspect-ratio: 5 / 6; background-position: 0 0; background-repeat: no-repeat; background-size: 400% 100%; transform-origin: 50% 100%; }
+.sprite[hidden] { display: none; }
+.idle { animation: breathe 2.4s ease-in-out infinite; }
+.working { animation: work .5s steps(1) infinite; }
+.waiting { animation: wave .5s steps(1) infinite; }
+.done { animation: hop .5s ease-out 2; }
+/* Frames: stand 0%, steps 33.333% and 66.667%, wave 100%. */
+@keyframes breathe { 50% { transform: scale(1.015, .98); } }
+@keyframes work { 0% { background-position: 33.333% 0; } 50% { background-position: 66.667% 0; } }
+@keyframes wave { 0% { background-position: 100% 0; } 50% { background-position: 0 0; } }
+@keyframes hop { 40% { transform: translateY(-14px); } }
+
+.employeeHead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-top: 1.25rem; }
+.state { padding: .3rem .75rem; border-radius: 99px; background: #e9eef1; color: #33424d; font-size: .85rem; line-height: 1.3; }
+.state_working { background: #d8edf8; color: #0f4c6c; }
+.state_waiting { background: #fff0c9; color: #6a4700; }
+.state_done { background: #d9f2df; color: #17562a; }
+.steps { display: grid; gap: .65rem; margin: 1.1rem 0 0; padding-block: 0; list-style: none; }
+.steps li { display: flex; align-items: center; gap: .7rem; color: #5b6871; line-height: 1.35; transition: color .2s ease; }
+.steps i { flex: none; width: .7rem; height: .7rem; background: #cdd7dc; }
+.steps .now { color: #11171c; }
+.steps .now i { background: #2f8fc0; animation: pulse .7s steps(2, end) infinite; }
+.steps .past { color: #11171c; }
+.steps .past i { background: #11171c; }
+@keyframes pulse { 50% { opacity: .25; } }
+
+.result { display: flex; flex: 1; flex-direction: column; margin-top: auto; padding-top: 1.5rem; }
+.result strong { margin-top: auto; font-size: clamp(1.4rem, 2vw, 1.9rem); font-weight: 600; line-height: 1.15; }
+.result p { margin: .8rem 0 1.4rem; line-height: 1.45; }
+.approve { width: 100%; padding: .95rem 1.1rem; border: 0; border-radius: 12px; background: #11171c; color: #fff; font: inherit; font-weight: 500; cursor: pointer; transition: background .2s ease; }
+.approve:hover { background: #176287; }
+.result .approved { margin: 0; padding: .95rem 1.1rem; border-radius: 12px; background: #d9f2df; color: #17562a; }
+.note { margin: 1rem 0 0; color: #26343d; font-size: .85rem; text-align: center; }
+
+@media (max-width: 991px) {
+  .grid { grid-template-columns: 1fr; }
+  .card { min-height: 0; }
+  .outcome { min-height: 17rem; }
+}
+@media (max-width: 767px) { .demo { margin-inline: -.5rem; border-radius: 22px; padding: .6rem .6rem 1rem; } .grid { gap: .6rem; } }
+@media (prefers-reduced-motion: reduce) { .demo * { animation: none !important; transition: none !important; } .waiting { background-position: 100% 0; } }

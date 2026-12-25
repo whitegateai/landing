@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 import { DocsPostsIntroductionPage } from "@/components/gate/generated/DocsPostsIntroductionPage";
 
 export const metadata: Metadata = {
-  title: "Şirketler İçin AI Dönüşümüne Başlangıç | WhiteGate",
-  description: "WhiteGate'in özel yazılım, otomasyon ve AI uygulamalarını mevcut iş araçlarıyla birlikte nasıl planlayıp kullanıma aldığını öğrenin.",
+  title: "İlk AI Çalışanınızla Başlangıç | WhiteGate",
+  description: "Bir AI çalışanının şirketinize nasıl kurulduğunu, araçlarınıza nasıl bağlandığını ve kurulumdan sonra nasıl desteklendiğini öğrenin.",
 };
 
 export default function Page() {

@@ -1,0 +1,48 @@
+.stage {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.runner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 68px;
+}
+
+.runner > div { line-height: 0; }
+.runner span { display: block; pointer-events: none; }
+.runner[data-moving="false"] * { animation-play-state: paused; }
+
+.card {
+  position: absolute;
+  z-index: 10000;
+  bottom: 4.5rem;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: max-content;
+  max-width: calc(100% - 2rem);
+  padding: .9rem 1rem .9rem 1.25rem;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 16px 40px rgb(20 55 71 / 22%);
+  color: #14232e;
+  pointer-events: auto;
+  transform: translateX(-50%);
+  animation: pop .35s ease;
+}
+
+.card p { margin: 0; }
+.card button { padding: .5rem .9rem; border: 0; border-radius: 999px; background: #89cff0; color: #10222e; cursor: pointer; font: inherit; }
+
+@keyframes pop { from { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .card { animation: none; }
+  .runner * { animation: none !important; }
+}

@@ -66,7 +66,7 @@ export default function Page() {
                 <p>Böylece ekibin ne açacağı, AI'ın ne yapacağı ve hangi durumda devredeceği anlaşılır. Kullanılan bilgi kaynağı değiştiğinde yanıtın nasıl güncelleneceği de kapsamda yer alır.</p>
 
                 <h2>Önce plan mı, doğrudan uygulama mı?</h2>
-                <p>Hangi işin seçileceği, veri kaynakları veya öncelik sırası belirsizse ayrıntılı <a href="/hizmetler">AI Dönüşüm Planı</a> işe yarar. Bu çalışma, aday uygulamaları sıralayıp ilk uygulamanın kapsamını netleştirir. İş, kullanıcı ve gerekli bağlantılar zaten belliyse doğrudan uygulama kapsamı ve teklifine geçilebilir. Kısa uygunluk görüşmesinde hangi yolun uygun olduğu konuşulur.</p>
+                <p>Hangi işin seçileceği, veri kaynakları veya öncelik sırası belirsizse önce <a href="/iletisim">ücretsiz AI danışmanlığı</a> işe yarar. Görüşmeden sonra hazırlanan yol haritası, aday işleri sıralayıp nereden başlanacağını gösterir. İş, kullanıcı ve gerekli bağlantılar zaten belliyse doğrudan haritalamaya geçilebilir.</p>
 
                 <h2>İlk kullanımda neye bakılır?</h2>
                 <ul>

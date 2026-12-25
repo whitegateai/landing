@@ -88,7 +88,7 @@ export function MiniCrowd() {
           prop={prop}
           delay={(index * 0.37) % 3}
           say={text.greet[index % text.greet.length]}
-          className={phone ? styles.phone : styles.wide}
+          className={`${phone ? styles.phone : styles.wide} ${x < 60 ? styles.near : ""}`}
           style={{ left: `${x}%`, top: `${y}%`, width: size }}
         />
       ))}

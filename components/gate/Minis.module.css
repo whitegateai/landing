@@ -86,6 +86,12 @@
 @keyframes stride { 0% { background-position: 33.333% 0; } 50% { background-position: 66.667% 0; } }
 @keyframes wave { 0% { background-position: 100% 0; } 50% { background-position: 0 0; } }
 
+/* Narrow laptops and tablets: the heading needs the left side. */
+@media (min-width: 768px) and (max-width: 1279px) {
+  .crowd .near { display: none; }
+  .crowd .mini { transform: translate(-50%, -50%) scale(.75); }
+}
+
 @media (max-width: 767px) {
   .crowd .wide { display: none; }
   .crowd .phone { transform: translate(-50%, -50%) scale(.7); }
